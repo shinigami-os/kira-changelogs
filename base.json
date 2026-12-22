@@ -4,6 +4,23 @@
   "entries": [
     {
       "date": "2026-12-22",
+      "release": "26.12-6",
+      "plain": [
+        "If an update of the base goes wrong, you can go back to the one before, even when the computer no longer starts.",
+        "Your SSD is cleaned up once a week, which keeps it fast.",
+        "The computer looks for updates once a day, and only tells you about them."
+      ],
+      "technical": [
+        "flux sys rollback base brings back the files the last upgrade replaced; kira.base=previous at boot does the same from the initramfs (kira-grub 1.5 has the menu entry).",
+        "New periodic service: fstrim once a week on the disks of /etc/fstab, flux check and flux sys check once a day.",
+        "musl is now updated with the base: the update list named a file that did not exist.",
+        "/run is mounted 0755, so only root can create files at its top.",
+        "The random seed is saved at shutdown and given back at boot (seedrng).",
+        "Ships flux 26.12-12."
+      ]
+    },
+    {
+      "date": "2026-12-22",
       "release": "26.12-5",
       "plain": [
         "Shutting down is cleaner: apps get time to save, and your disks are closed properly.",
