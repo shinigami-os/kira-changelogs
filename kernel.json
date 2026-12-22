@@ -1,0 +1,43 @@
+{
+  "id": "kernel",
+  "name": "Shinigami",
+  "entries": [
+    {
+      "date": "2026-12-22",
+      "release": "26.12-2",
+      "plain": [
+        "When memory runs low, the computer stays responsive for longer.",
+        "Windows games can run more smoothly with recent versions of Wine and Proton.",
+        "A big download slows your other connections down less.",
+        "Apps can lock themselves in, so a broken one does less harm."
+      ],
+      "technical": [
+        "Multi-gen LRU and zswap with zstd are on; transparent huge pages only on request (madvise).",
+        "NTSYNC as a module, for Wine's and Proton's Windows synchronisation calls.",
+        "fq_codel is the default queue; BBR is available but not the default.",
+        "Landlock, random kernel stack offsets and registers cleared on return.",
+        "PSI (memory, CPU and disk pressure) is on. Still Linux 7.3.1."
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "release": "26.12-1",
+      "plain": [
+        "Virtual machines get their network again."
+      ],
+      "technical": [
+        "sch_htb and the other traffic shaping modules, which libvirt's NAT network needs, and macvtap."
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "release": "26.12",
+      "plain": [
+        "More laptops work out of the box: sound, Wi-Fi, Bluetooth, card readers and touchpads."
+      ],
+      "technical": [
+        "Pin control and GPIO drivers, AMD and Intel audio, more Wi-Fi and Bluetooth, card readers and platform drivers, and a fallback display."
+      ]
+    }
+  ]
+}

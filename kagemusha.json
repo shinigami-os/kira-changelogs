@@ -1,0 +1,17 @@
+{
+  "id": "kagemusha",
+  "name": "Kagemusha",
+  "entries": [
+    {
+      "date": "2026-11-27",
+      "plain": [
+        "First release: apps see a bigger screen than the one you have, and it is shown scaled down.",
+        "Choose the size in Settings, under Add-ons."
+      ],
+      "technical": [
+        "A user-level daemon, kagemushad, drives a virtual screen of the evdi kernel module and copies it to the real one; kage is its command.",
+        "Needs the Shinigami kernel 26.11-3 or newer, for evdi's larger sizes and vblank timer."
+      ]
+    }
+  ]
+}

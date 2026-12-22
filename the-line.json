@@ -1,0 +1,52 @@
+{
+  "id": "the-line",
+  "name": "The Line",
+  "entries": [
+    {
+      "date": "2026-12-22",
+      "plain": [
+        "Settings has an Updates page: it shows what there is to install and does it for you.",
+        "Every Kira tool tells you what changed, on the same page.",
+        "Kira now has a firewall. You can turn it and the remote login on or off in Settings, under Network.",
+        "When memory runs out, the app using the most is closed before the whole computer freezes.",
+        "The desktop uses less memory, above all with several screens.",
+        "Installing an add-on or turning on face login now asks for your password every time."
+      ],
+      "technical": [
+        "New Updates section: reads /var/lib/flux/updates and sys-updates, installs through the-line-settings-admin, and the work goes on when Settings is closed. Changelogs come from this repo and are cached in ~/.cache/the-line/changelogs.",
+        "The root helper has a second name with its own polkit action (auth_admin instead of auth_admin_keep) for add-ons, face-pam, the firewall, remote login and updates.",
+        "Panels and dialogs are built per screen on first use: about 6 MB and 80 ms less per screen at start.",
+        "Wallpaper and icon pixels leave main memory once the GPU has them, about 30 MB less.",
+        "kira-desktop-apps 1.8 brings kira-firewall (nftables, nothing new comes in except SSH when it is on, mDNS and ping) and kira-earlyoom (acts under 5 % of memory and 10 % of swap)."
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "plain": [
+        "Power saver, balanced and performance can be picked in quick settings.",
+        "Quick settings lets you choose where the sound plays and which microphone is used.",
+        "Bluetooth devices stay paired and connect right after pairing."
+      ],
+      "technical": [
+        "Power modes through power-profiles-daemon; no daemon, no row.",
+        "PipeWire outputs and inputs in a view of the status panel, opened from the volume row.",
+        "Bluetooth pairing waits for the bond before it trusts and connects the device."
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "plain": [
+        "Sleeve: put a floating window or some files away with Super+S and take them back anywhere.",
+        "A TV that cuts off the picture's edges can be fixed in Settings, under Displays.",
+        "You can choose the shell of your terminal in Settings; fish is installed the first time you pick it.",
+        "The four-finger swipe between workspaces follows your fingers again."
+      ],
+      "technical": [
+        "Sleeve holds windows on a special workspace and files until logout; a floating window that opens a tiled one is put away by itself (sleeveAuto).",
+        "Hidden edges are a reserved area per screen, in % (screenEdges in config.json), read by Hyprland too.",
+        "Login shell changed with usermod by the settings helper, limited to the shells in /etc/shells.",
+        "Paired devices can be forgotten from the status panel, and a mouse button can be a shortcut."
+      ]
+    }
+  ]
+}

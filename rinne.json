@@ -1,0 +1,19 @@
+{
+  "id": "rinne",
+  "name": "Rinne",
+  "entries": [
+    {
+      "date": "2026-12-10",
+      "plain": [
+        "First release: Conway's Game of Life lives on your wallpaper, and you can draw in it.",
+        "A catalogue of patterns to place, and an editor that opens over the desktop.",
+        "Notifications can fly across it as little gliders."
+      ],
+      "technical": [
+        "The simulation runs on the GPU through Qt's QRhi, as an add-on of The Line (module, overlay and settings hooks).",
+        "Ctrl+Delete in the editor wipes the screen.",
+        "The dashboard shows the generation and the population."
+      ]
+    }
+  ]
+}

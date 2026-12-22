@@ -1,0 +1,27 @@
+{
+  "id": "kokuin",
+  "name": "Kokuin",
+  "entries": [
+    {
+      "date": "2026-11-19",
+      "plain": [
+        "Actions that can't be used on your computer are greyed out, and say why."
+      ],
+      "technical": [
+        "The status JSON says whether the probe file is there and whether UEFI and Secure Boot allow it.",
+        "The partition's GUID is read from the GPT when udev makes no by-partuuid link."
+      ]
+    },
+    {
+      "date": "2026-11-13",
+      "plain": [
+        "First release: see how your computer starts, step by step, from the power button to the desktop.",
+        "It follows the accent colour of your desktop."
+      ],
+      "technical": [
+        "A Quickshell interface over kokuin-cli.",
+        "Recording can start in the initramfs, and an EFI probe can time the firmware and the boot loader."
+      ]
+    }
+  ]
+}

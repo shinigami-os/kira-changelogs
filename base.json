@@ -1,0 +1,44 @@
+{
+  "id": "base",
+  "name": "Kira base",
+  "entries": [
+    {
+      "date": "2026-12-22",
+      "release": "26.12-5",
+      "plain": [
+        "Shutting down is cleaner: apps get time to save, and your disks are closed properly.",
+        "After a power cut, your disks are checked and repaired at the next start.",
+        "Temporary files now live in memory and are gone when the computer turns off.",
+        "The computer is better protected against programs that try to misuse it."
+      ],
+      "technical": [
+        "Stage 3 stops the services, sends TERM and waits up to 5 seconds, turns swap off, unmounts everything and remounts the root read-only.",
+        "The initramfs runs e2fsck -p on the root disk and on the ext2/3/4 entries of /etc/fstab before they are mounted.",
+        "/tmp is a tmpfs of at most half the RAM, unless /etc/fstab has its own entry.",
+        "fs.protected_*, kernel.kptr_restrict and rp_filter=2 are set at boot, then the files in sysctl.d.",
+        "Every source of the build is pinned by checksum or commit; Intel and AMD microcode updated."
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "release": "26.12-4",
+      "plain": [
+        "The system summary in the terminal shows your own name and shell, not the administrator's."
+      ],
+      "technical": [
+        "fetch reads the user and the shell it runs in, fish included.",
+        "Ships flux 26.12-10."
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "release": "26.12-3",
+      "plain": [
+        "New installs start with the latest flux."
+      ],
+      "technical": [
+        "Ships flux 26.12-9."
+      ]
+    }
+  ]
+}

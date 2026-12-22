@@ -1,0 +1,46 @@
+{
+  "id": "flux",
+  "name": "flux",
+  "entries": [
+    {
+      "date": "2026-12-22",
+      "release": "26.12-12",
+      "plain": [
+        "If a new Kira base causes trouble, one command brings the previous one back.",
+        "Two flux commands started together no longer get in each other's way: the second one waits."
+      ],
+      "technical": [
+        "flux sys rollback base: every file an update of the base replaces is kept in /var/lib/flux/base-previous; a second rollback undoes the first.",
+        "Commands that change the system take a lock on /run/flux.lock.",
+        "flux sys check saves what it found in /var/lib/flux/sys-updates, and /run/flux-restart says what waits for a restart.",
+        "flux sys upgrade does the kernel before the base, so the base can give the new kernel its newer initramfs."
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "release": "26.12-11",
+      "plain": [
+        "Packages are checked all the way through before anything is installed.",
+        "When a build tool is missing, flux names the right package to install."
+      ],
+      "technical": [
+        "Alpine packages are checked against the hash in the signed index: a mirror could swap in another package signed with the same key.",
+        "Root's builds and downloads moved from /tmp to /var/cache/flux/build, which only root can write to."
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "release": "26.12-10",
+      "plain": [
+        "You can tell flux to leave a package alone with flux hold.",
+        "The list before an update shows which part of each version changes.",
+        "flux upgrade installs exactly what flux check showed you."
+      ],
+      "technical": [
+        "flux hold and flux unhold: held packages are never installed, upgraded or removed (/var/lib/flux/held).",
+        "flux upgrade reads /var/lib/flux/updates and doesn't check again.",
+        "Installing a package that was only there as a dependency marks it as wanted, so autoremove keeps it."
+      ]
+    }
+  ]
+}
