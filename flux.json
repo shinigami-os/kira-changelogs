@@ -4,6 +4,21 @@
   "entries": [
     {
       "date": "2026-12-22",
+      "release": "26.12-13",
+      "plain": [
+        "You can undo the last thing flux did: flux undo puts the packages back as they were.",
+        "flux history lists what was installed, updated and removed, and when.",
+        "Two Kira packages can no longer overwrite each other's files without a word."
+      ],
+      "technical": [
+        "flux undo: every file a command replaces or removes is kept in /var/lib/flux/history, for the last 3 commands; a second undo goes one step further back. Your edits in /etc stay.",
+        "Package scripts and flux sys commands are not undone. With less than 3 GB free, nothing is kept and flux says so.",
+        "A file that belongs to another Kira package stops the install, unless it is the same file or -f is given. A Kira package can still replace an Alpine one's files, by design.",
+        "Links planted in /run are not followed."
+      ]
+    },
+    {
+      "date": "2026-12-22",
       "release": "26.12-12",
       "plain": [
         "If a new Kira base causes trouble, one command brings the previous one back.",
