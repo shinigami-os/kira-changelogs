@@ -5,10 +5,10 @@
     {
       "date": "2026-12-22",
       "plain": [
-        "Settings has an Updates page: it shows what there is to install and does it for you.",
-        "Every Kira tool tells you what changed, on the same page.",
+        "Settings has an Updates page: it installs what there is, and tells you what changed in every Kira tool.",
         "Kira now has a firewall. You can turn it and the remote login on or off in Settings, under Network.",
         "When memory runs out, the app using the most is closed before the whole computer freezes.",
+        "CDs and DVDs open by themselves when you put them in.",
         "The desktop uses less memory, above all with several screens.",
         "Installing an add-on or turning on face login now asks for your password every time."
       ],
@@ -17,7 +17,7 @@
         "The root helper has a second name with its own polkit action (auth_admin instead of auth_admin_keep) for add-ons, face-pam, the firewall, remote login and updates.",
         "Panels and dialogs are built per screen on first use: about 6 MB and 80 ms less per screen at start.",
         "Wallpaper and icon pixels leave main memory once the GPU has them, about 30 MB less.",
-        "kira-desktop-apps 1.8 brings kira-firewall (nftables, nothing new comes in except SSH when it is on, mDNS and ping) and kira-earlyoom (acts under 5 % of memory and 10 % of swap)."
+        "kira-desktop-apps 1.8 brings kira-firewall (nftables, nothing new comes in except SSH when it is on, mDNS and ping) and kira-earlyoom (acts under 5 % of memory and 10 % of swap); kira-automount 1.2 polls removable drives, gives the CD drive to the video group and unmounts on eject."
       ]
     },
     {
